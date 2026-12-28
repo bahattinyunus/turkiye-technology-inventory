@@ -1,5 +1,8 @@
 # 🇹🇷 Milli Teknoloji Envanteri (National Defense & Tech Portal)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <p align="center">
   <img src="_ASSETS/hero_banner.png" alt="Milli Teknoloji Envanteri Hero Banner" width="100%">
 </p>
